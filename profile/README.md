@@ -143,6 +143,35 @@ https://github.com/user-attachments/assets/500141e8-4980-48e6-af06-7ddef3c3b8e4
 </tr>
 </table>
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center"><img src="https://github.com/user-attachments/assets/b6bacc6d-df9d-494e-b484-0f9faed38234" width="72" alt="JaKing pixel character"/></td>
+<td align="center"><img src="https://github.com/user-attachments/assets/1af911b9-20c6-4415-89e8-3ca321bb5553" width="72" alt="Iron Oath pixel character"/></td>
+<td align="center"><img src="https://github.com/user-attachments/assets/174ccb89-c9ff-467c-8c78-e8620f8b9936" width="72" alt="Arcane Deck pixel character"/></td>
+<td align="center"><img src="https://github.com/user-attachments/assets/e77c3fe8-4cf5-499a-89aa-aba2334b1e1f" width="72" alt="Lunar Habitat pixel character"/></td>
+<td align="center"><img src="https://github.com/user-attachments/assets/34fc77ba-94ee-4da9-bbd0-fb40510457a7" width="72" alt="Circuit Siege pixel character"/></td>
+<td align="center"><img src="https://github.com/user-attachments/assets/a7ea8371-81b6-4b5b-aa23-4a2ef839c1ea" width="72" alt="Slimefall TD pixel character"/></td>
+<td align="center"><img src="https://github.com/user-attachments/assets/ff5783c2-03f9-4f59-a3e7-4c88f7d36720" width="72" alt="Pocket Wilds pixel character"/></td>
+<td align="center"><img src="https://github.com/user-attachments/assets/270ac618-b393-4bf6-acbc-56625bd58a5f" width="72" alt="Infinite School pixel character"/></td>
+</tr>
+<tr>
+<td align="center"><sub><b>JaKing</b><br>Studio mascot</sub></td>
+<td align="center"><sub><b>Iron Oath</b><br>Tactics</sub></td>
+<td align="center"><sub><b>Arcane Deck</b><br>Deckbuilder</sub></td>
+<td align="center"><sub><b>Lunar Habitat</b><br>NASA HUNCH</sub></td>
+<td align="center"><sub><b>Circuit Siege</b><br>Tower defense</sub></td>
+<td align="center"><sub><b>Slimefall TD</b><br>Tower defense</sub></td>
+<td align="center"><sub><b>Pocket Wilds</b><br>Adventure</sub></td>
+<td align="center"><sub><b>Infinite School</b><br>Story RPG</sub></td>
+</tr>
+</table>
+
+<sub>👾 Original pixel cast, hand-drawn for JaKing Studios games</sub>
+
+</div>
+
 ### 🏥 Featured build · VITA Medical Center
 
 <table><tr><td>
@@ -152,6 +181,39 @@ https://github.com/user-attachments/assets/2bc72e1f-b8f5-4779-9622-7831ce89bb28
 </td></tr></table>
 
 A hospital-campus first-aid training sim built in **Blender** and **Unity** for PC and VR. It has story-driven emergencies (bleeding, choking, CPR + AED and more), Training and Certification modes, and multiplayer. [Source on GitHub](https://github.com/JaiGod/vita-medical-center)
+
+### 🚀 Science & NASA
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**🛰️ My NASA HUNCH work**
+
+| Project | Link |
+|---|:-:|
+| 🌙 Lunar Smart Adaptive Habitat | [Website](https://jaigod.github.io/LunarSmartAdaptiveHabitat/) |
+| 🧑‍🚀 LUNA-X habitat uniform | [Website](https://jaigod.github.io/LunarSmartAdaptiveHabitat/luna-x/habitat-uniform/) |
+| 🎮 Lunar Habitat Commander (VR) | Meta Horizon Store |
+| 🏅 NASA Award of Honor | Rutgers presentation, 400+ models |
+
+</td>
+<td valign="top" width="50%">
+
+**📺 Science & space news to watch**
+
+| Video | Source |
+|---|:-:|
+| 🚀 [Artemis II: Flight Day 1 Highlights](https://www.nasa.gov/video-detail/artemis-ii-flight-day-1-highlights/) | NASA |
+| 🌕 [Moon Over Orion](https://www.nasa.gov/video-detail/art002m1010940907-shared-art-dl-1-2026-094-0907-1/) | NASA |
+| 👨‍🚀 [Artemis II Cabin Views to MECO](https://www.nasa.gov/video-detail/art002m1200912238c-meco-cab3-720/) | NASA |
+| 🔭 [How Astronauts Will Observe the Moon](https://svs.gsfc.nasa.gov/14952) | NASA Goddard |
+| 🛠️ [Student-Built Space Hardware (HUNCH)](https://www.nasa.gov/podcasts/houston-we-have-a-podcast/student-built-space-hardware/) | NASA JSC |
+| 🎓 [Students Team Up with NASA (HUNCH)](https://www.pbs.org/video/local-students-team-up-with-nasa-astronauts-q1hw33/) | PBS |
+
+</td>
+</tr>
+</table>
 
 ### 👑 Premium collection
 
