@@ -121,7 +121,7 @@ More Unity games published at **[play.unity.com/u/jaineil32624_unity](https://pl
 
 ## 🎮 JaKing Studios · Live on itch.io
 
-https://github.com/user-attachments/assets/2bc72e1f-b8f5-4779-9622-7831ce89bb28
+https://github.com/user-attachments/assets/500141e8-4980-48e6-af06-7ddef3c3b8e4
 
 <sub>👑 <b>JaKing Studios</b> · <i>Where Innovation Reigns</i></sub>
 
@@ -147,7 +147,7 @@ https://github.com/user-attachments/assets/2bc72e1f-b8f5-4779-9622-7831ce89bb28
 
 <table><tr><td>
 
-https://github.com/user-attachments/assets/500141e8-4980-48e6-af06-7ddef3c3b8e4
+https://github.com/user-attachments/assets/2bc72e1f-b8f5-4779-9622-7831ce89bb28
 
 </td></tr></table>
 
