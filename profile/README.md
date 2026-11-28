@@ -117,74 +117,182 @@ More Unity games published at **[play.unity.com/u/jaineil32624_unity](https://pl
 
 <img src="assets/divider.svg" width="100%">
 
-## 🎮 JaKing Studios on itch.io
+<div align="center">
 
-All JaiGod games are now published on itch.io. Each page is themed, the browser games play right on the page, and the 3D asset packs sit on a separate store.
+## 🎮 JaKing Studios · Live on itch.io
 
-### 🕹️ Games: [jaineil32624.itch.io](https://jaineil32624.itch.io)
+https://github.com/user-attachments/assets/2bc72e1f-b8f5-4779-9622-7831ce89bb28
 
-| Game | Price | Play |
-|---|---|---|
-| ⚔️ Starfall Chronicle | $5 (offline copy) · browser free | [itch.io](https://jaineil32624.itch.io/starfall-chronicle) |
-| 🏰 Citadel 3D | $5 (offline copy) · browser free | [itch.io](https://jaineil32624.itch.io/citadel-3d) |
-| 🛡️ Iron Oath Tactics | $5 (offline copy) · browser free | [itch.io](https://jaineil32624.itch.io/iron-oath-tactics) |
-| 🃏 Arcane Deck | $5 (offline copy) · browser free | [itch.io](https://jaineil32624.itch.io/arcane-deck) |
-| 🗡️ Runebound Saga | $5 (offline copy) · browser free | [itch.io](https://jaineil32624.itch.io/runebound-saga) |
-| 🏁 Turbo Tots Kart | $5 (offline copy) · browser free | [itch.io](https://jaineil32624.itch.io/turbo-tots-kart) |
-| 🧟 Deadline District | $5 (offline copy) · browser free | [itch.io](https://jaineil32624.itch.io/deadline-district) |
-| 🌱 Sprout Tamers | Free | [itch.io](https://jaineil32624.itch.io/sprout-tamers) |
-| 💜 The Hollow Between | Free | [itch.io](https://jaineil32624.itch.io/the-hollow-between) |
-| 🐾 Pocket Wilds | Free | [itch.io](https://jaineil32624.itch.io/pocket-wilds) |
-| 🔥 Ember Crypt | Free | [itch.io](https://jaineil32624.itch.io/ember-crypt) |
-| ⚡ Voltline | Free | [itch.io](https://jaineil32624.itch.io/voltline) |
-| 🏝️ Isle of Embers | Free | [itch.io](https://jaineil32624.itch.io/isle-of-embers) |
-| 🌙 Moonfarm | Free | [itch.io](https://jaineil32624.itch.io/moonfarm) |
-| 🌾 Harvest Hollow | Free | [itch.io](https://jaineil32624.itch.io/harvest-hollow) |
-| 🏰 Bulwark TDS | Free | [itch.io](https://jaineil32624.itch.io/bulwark-tds) |
-| 🔌 Circuit Siege | Free | [itch.io](https://jaineil32624.itch.io/circuit-siege) |
-| ⚒️ Blade & Bellows | Free | [itch.io](https://jaineil32624.itch.io/blade-and-bellows) |
-| ☁️ Cloud Climb 3D | Free | [itch.io](https://jaineil32624.itch.io/cloud-climb-3d) |
-| 🌠 Stellar Barrage | Free | [itch.io](https://jaineil32624.itch.io/stellar-barrage) |
-| 🎵 Pulse Runner | Free | [itch.io](https://jaineil32624.itch.io/pulse-runner) |
-| 🚀 Orbit Sling | Free | [itch.io](https://jaineil32624.itch.io/orbit-sling) |
-| 🏎️ Neon Drift 3D | Free | [itch.io](https://jaineil32624.itch.io/neon-drift-3d) |
-| 🏎️ HYPERCAR-X Drive | Free | [itch.io](https://jaineil32624.itch.io/hypercar-x-drive) |
-| 🛸 Nova Vanguard | Free | [itch.io](https://jaineil32624.itch.io/nova-vanguard) |
-| 🌸 Bloomfolk Gardens | Free | [itch.io](https://jaineil32624.itch.io/bloomfolk-gardens) |
-| 🟢 Slimefall TD | Free | [itch.io](https://jaineil32624.itch.io/slimefall-td) |
-| 🏫 Infinite School | Free | [itch.io](https://jaineil32624.itch.io/infinite-school) |
-| 💸 Money Empire | Free | [itch.io](https://jaineil32624.itch.io/money-empire) |
-| 🍩 Glaze & Grind | Free | [itch.io](https://jaineil32624.itch.io/glaze-and-grind) |
-| 🐾 Whiskerwag | Free | [itch.io](https://jaineil32624.itch.io/whiskerwag) |
-| 🥷 Stickman: Shadow Wars | Free | [itch.io](https://jaineil32624.itch.io/stickman-shadow-wars) |
-| 🚗 Combat Road | Free | [itch.io](https://jaineil32624.itch.io/combat-road) |
-| 💰 Money Click | Free | [itch.io](https://jaineil32624.itch.io/money-click) |
-| 🍪 Cookie Clicker Party | Free | [itch.io](https://jaineil32624.itch.io/cookie-clicker-party) |
-| 🧠 Mind-Game Simulator | Free | [itch.io](https://jaineil32624.itch.io/mind-game-simulator) |
-| 🌍 EpicWorlds50 | Free | [itch.io](https://jaineil32624.itch.io/epicworlds50) |
+<sub>👑 <b>JaKing Studios</b> · <i>Where Innovation Reigns</i></sub>
 
-🔥 **Black Friday 2026:** 50% off every paid project until Dec 2: [itch.io/s/226953/black-friday-2026](https://itch.io/s/226953/black-friday-2026)
+<a href="https://jaineil32624.itch.io"><img src="https://img.shields.io/badge/Games-37%20live-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white"/></a>
+<a href="https://jaineil326242.itch.io"><img src="https://img.shields.io/badge/3D%20Assets-12%20packs-7B5CFA?style=for-the-badge&logo=itchdotio&logoColor=white"/></a>
+<a href="https://itch.io/s/226953/black-friday-2026"><img src="https://img.shields.io/badge/Black%20Friday-50%25%20off-111111?style=for-the-badge&logo=fireship&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Play-in%20browser-2EA043?style=for-the-badge&logo=html5&logoColor=white"/>
 
-### 🧊 3D asset store: [jaineil326242.itch.io](https://jaineil326242.itch.io)
+<sub>Every page has a custom theme and a playable HTML5 build. Premium titles sell an offline copy; the browser version stays free.</sub>
 
-Game-ready Blender models (FBX/OBJ/GLB + .blend + PBR textures). Each page shows turntable GIFs and a pixel-art preview.
+</div>
 
-| Pack | Price |
-|---|---|
-| ⚔️ [Jaking Armory: 12 AAA Weapons](https://jaineil326242.itch.io/jaking-armory-12-aaa-weapons) | $10 |
-| 🏰 [10 Military Defense Towers](https://jaineil326242.itch.io/jaking-armory-military-towers) | $10 |
-| 🛸 [9 Sci-Fi & Trap Towers](https://jaineil326242.itch.io/jaking-armory-scifi-trap-towers) | $10 |
-| 🗡️ [6 Swords & 6 Metal Badges](https://jaineil326242.itch.io/jaking-armory-swords-and-badges) | $10 |
-| 🏗️ [6 Military Base Buildings](https://jaineil326242.itch.io/jaking-armory-6-military-base-buildings) | $10 |
-| 🏎️ [HYPERCAR-X Electric Hypercar](https://jaineil326242.itch.io/hypercar-x-electric-hypercar-3d-model) | $10 |
-| 🌙 [Lunar Smart Adaptive Habitat: Model & 3D-Print Kit](https://jaineil326242.itch.io/lunar-habitat-3d-kit) | $10 |
-| 🎖️ [12 Soldier Jewelry](https://jaineil326242.itch.io/jaking-armory-soldier-jewelry) | $5 |
-| 🌳 [12 Trees & Potted Flowers](https://jaineil326242.itch.io/jaking-armory-trees-and-flowers) | $5 |
-| 👕 [12 Shirts & Hoodies](https://jaineil326242.itch.io/jaking-armory-shirts-and-hoodies) | $5 |
-| 👖 [12 Pants & Belts](https://jaineil326242.itch.io/jaking-armory-pants-and-belts) | $5 |
-| 🧥 [12 Coats & Gloves](https://jaineil326242.itch.io/jaking-armory-coats-and-gloves) | $5 |
+<table>
+<tr>
+<td align="center" width="25%"><h3>37</h3><sub>published games</sub></td>
+<td align="center" width="25%"><h3>7</h3><sub>premium titles · $5</sub></td>
+<td align="center" width="25%"><h3>12</h3><sub>3D model packs</sub></td>
+<td align="center" width="25%"><h3>2</h3><sub>itch.io storefronts</sub></td>
+</tr>
+</table>
 
-The low-poly packs (ARSENAL, COZY HOME, METRO BLOCKS and more) are on [jaineil32624.itch.io](https://jaineil32624.itch.io) and [Gumroad](https://jaineil.gumroad.com).
+### 🏥 Featured build · VITA Medical Center
+
+<table><tr><td>
+
+https://github.com/user-attachments/assets/500141e8-4980-48e6-af06-7ddef3c3b8e4
+
+</td></tr></table>
+
+A hospital-campus first-aid training sim built in **Blender** and **Unity** for PC and VR. It has story-driven emergencies (bleeding, choking, CPR + AED and more), Training and Certification modes, and multiplayer. [Source on GitHub](https://github.com/JaiGod/vita-medical-center)
+
+### 👑 Premium collection
+
+> 🔥 **Black Friday 2026:** all paid projects are **50% off until Dec 2** → [view the sale](https://itch.io/s/226953/black-friday-2026)
+
+| | Title | Genre | Offline copy | Browser | |
+|:-:|---|---|:-:|:-:|:-:|
+| ⚔️ | **Starfall Chronicle** | Action RPG | `$5` | ✅ Free | [▶ Play](https://jaineil32624.itch.io/starfall-chronicle) |
+| 🏰 | **Citadel 3D** | 3D Strategy | `$5` | ✅ Free | [▶ Play](https://jaineil32624.itch.io/citadel-3d) |
+| 🛡️ | **Iron Oath Tactics** | Tactics | `$5` | ✅ Free | [▶ Play](https://jaineil32624.itch.io/iron-oath-tactics) |
+| 🃏 | **Arcane Deck** | Deckbuilder | `$5` | ✅ Free | [▶ Play](https://jaineil32624.itch.io/arcane-deck) |
+| 🗡️ | **Runebound Saga** | RPG | `$5` | ✅ Free | [▶ Play](https://jaineil32624.itch.io/runebound-saga) |
+| 🏁 | **Turbo Tots Kart** | Kart Racing | `$5` | ✅ Free | [▶ Play](https://jaineil32624.itch.io/turbo-tots-kart) |
+| 🧟 | **Deadline District** | Survival | `$5` | ✅ Free | [▶ Play](https://jaineil32624.itch.io/deadline-district) |
+
+### 🕹️ Free-to-play library · 30 games
+
+<details>
+<summary><b>🗡️ RPG & Adventure</b> &nbsp;·&nbsp; 6 games</summary>
+<br>
+
+| | Title | |
+|:-:|---|:-:|
+| 🌱 | Sprout Tamers | [▶ Play](https://jaineil32624.itch.io/sprout-tamers) |
+| 💜 | The Hollow Between | [▶ Play](https://jaineil32624.itch.io/the-hollow-between) |
+| 🐾 | Pocket Wilds | [▶ Play](https://jaineil32624.itch.io/pocket-wilds) |
+| 🔥 | Ember Crypt | [▶ Play](https://jaineil32624.itch.io/ember-crypt) |
+| 🏝️ | Isle of Embers | [▶ Play](https://jaineil32624.itch.io/isle-of-embers) |
+| 🏫 | Infinite School | [▶ Play](https://jaineil32624.itch.io/infinite-school) |
+
+</details>
+
+<details>
+<summary><b>🌾 Cozy & Sim</b> &nbsp;·&nbsp; 7 games</summary>
+<br>
+
+| | Title | |
+|:-:|---|:-:|
+| 🌙 | Moonfarm | [▶ Play](https://jaineil32624.itch.io/moonfarm) |
+| 🌾 | Harvest Hollow | [▶ Play](https://jaineil32624.itch.io/harvest-hollow) |
+| 🌸 | Bloomfolk Gardens | [▶ Play](https://jaineil32624.itch.io/bloomfolk-gardens) |
+| ⚒️ | Blade & Bellows | [▶ Play](https://jaineil32624.itch.io/blade-and-bellows) |
+| 🍩 | Glaze & Grind | [▶ Play](https://jaineil32624.itch.io/glaze-and-grind) |
+| 🐾 | Whiskerwag | [▶ Play](https://jaineil32624.itch.io/whiskerwag) |
+| 🧠 | Mind-Game Simulator | [▶ Play](https://jaineil32624.itch.io/mind-game-simulator) |
+
+</details>
+
+<details>
+<summary><b>🏰 Strategy & Tower Defense</b> &nbsp;·&nbsp; 4 games</summary>
+<br>
+
+| | Title | |
+|:-:|---|:-:|
+| 🏰 | Bulwark TDS | [▶ Play](https://jaineil32624.itch.io/bulwark-tds) |
+| 🔌 | Circuit Siege | [▶ Play](https://jaineil32624.itch.io/circuit-siege) |
+| 🟢 | Slimefall TD | [▶ Play](https://jaineil32624.itch.io/slimefall-td) |
+| ⚡ | Voltline | [▶ Play](https://jaineil32624.itch.io/voltline) |
+
+</details>
+
+<details>
+<summary><b>🏎️ Racing & Driving</b> &nbsp;·&nbsp; 3 games</summary>
+<br>
+
+| | Title | |
+|:-:|---|:-:|
+| 🏎️ | Neon Drift 3D | [▶ Play](https://jaineil32624.itch.io/neon-drift-3d) |
+| 🏎️ | HYPERCAR-X Drive | [▶ Play](https://jaineil32624.itch.io/hypercar-x-drive) |
+| 🚗 | Combat Road | [▶ Play](https://jaineil32624.itch.io/combat-road) |
+
+</details>
+
+<details>
+<summary><b>🚀 Arcade & Action</b> &nbsp;·&nbsp; 6 games</summary>
+<br>
+
+| | Title | |
+|:-:|---|:-:|
+| 🌠 | Stellar Barrage | [▶ Play](https://jaineil32624.itch.io/stellar-barrage) |
+| 🛸 | Nova Vanguard | [▶ Play](https://jaineil32624.itch.io/nova-vanguard) |
+| 🚀 | Orbit Sling | [▶ Play](https://jaineil32624.itch.io/orbit-sling) |
+| 🎵 | Pulse Runner | [▶ Play](https://jaineil32624.itch.io/pulse-runner) |
+| ☁️ | Cloud Climb 3D | [▶ Play](https://jaineil32624.itch.io/cloud-climb-3d) |
+| 🥷 | Stickman: Shadow Wars | [▶ Play](https://jaineil32624.itch.io/stickman-shadow-wars) |
+
+</details>
+
+<details>
+<summary><b>💰 Idle & Tycoon</b> &nbsp;·&nbsp; 4 games</summary>
+<br>
+
+| | Title | |
+|:-:|---|:-:|
+| 💸 | Money Empire | [▶ Play](https://jaineil32624.itch.io/money-empire) |
+| 💰 | Money Click | [▶ Play](https://jaineil32624.itch.io/money-click) |
+| 🍪 | Cookie Clicker Party | [▶ Play](https://jaineil32624.itch.io/cookie-clicker-party) |
+| 🌍 | EpicWorlds50 | [▶ Play](https://jaineil32624.itch.io/epicworlds50) |
+
+</details>
+
+### 🧊 JaKing Armory · 3D asset store
+
+<a href="https://jaineil326242.itch.io"><img src="https://img.shields.io/badge/Visit%20store-jaineil326242%2Eitch%2Eio-7B5CFA?style=for-the-badge&logo=itchdotio&logoColor=white"/></a>
+
+Game-ready Blender models with **FBX · OBJ · GLB · .blend · PBR textures**. Every page previews the models with turntable GIFs and animated pixel art.
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**💎 High-detail · `$10`**
+
+| Pack | Models |
+|---|:-:|
+| ⚔️ [Jaking Armory: 12 AAA Weapons](https://jaineil326242.itch.io/jaking-armory-12-aaa-weapons) | 12 |
+| 🏰 [Military Defense Towers](https://jaineil326242.itch.io/jaking-armory-military-towers) | 10 |
+| 🛸 [Sci-Fi & Trap Towers](https://jaineil326242.itch.io/jaking-armory-scifi-trap-towers) | 9 |
+| 🗡️ [Swords & Metal Badges](https://jaineil326242.itch.io/jaking-armory-swords-and-badges) | 12 |
+| 🏗️ [Military Base Buildings](https://jaineil326242.itch.io/jaking-armory-6-military-base-buildings) | 6 |
+| 🏎️ [HYPERCAR-X Electric Hypercar](https://jaineil326242.itch.io/hypercar-x-electric-hypercar-3d-model) | 1 |
+| 🌙 [Lunar Smart Adaptive Habitat Kit](https://jaineil326242.itch.io/lunar-habitat-3d-kit) | Kit |
+
+</td>
+<td valign="top" width="50%">
+
+**🎒 Essentials · `$5`**
+
+| Pack | Models |
+|---|:-:|
+| 🎖️ [Soldier Jewelry](https://jaineil326242.itch.io/jaking-armory-soldier-jewelry) | 12 |
+| 🌳 [Trees & Potted Flowers](https://jaineil326242.itch.io/jaking-armory-trees-and-flowers) | 12 |
+| 👕 [Shirts & Hoodies](https://jaineil326242.itch.io/jaking-armory-shirts-and-hoodies) | 12 |
+| 👖 [Pants & Belts](https://jaineil326242.itch.io/jaking-armory-pants-and-belts) | 12 |
+| 🧥 [Coats & Gloves](https://jaineil326242.itch.io/jaking-armory-coats-and-gloves) | 12 |
+
+</td>
+</tr>
+</table>
+
+<sub>Low-poly packs (ARSENAL, COZY HOME, METRO BLOCKS and more) are on [jaineil32624.itch.io](https://jaineil32624.itch.io) and [Gumroad](https://jaineil.gumroad.com).</sub>
 
 ---
 
