@@ -184,11 +184,7 @@ A hospital-campus first-aid training sim built in **Blender** and **Unity** for 
 
 ### 🚀 Science & NASA
 
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**🛰️ My NASA HUNCH work**
+#### 🛰️ My NASA HUNCH work
 
 | Project | Link |
 |---|:-:|
@@ -197,10 +193,7 @@ A hospital-campus first-aid training sim built in **Blender** and **Unity** for 
 | 🎮 Lunar Habitat Commander (VR) | Meta Horizon Store |
 | 🏅 NASA Award of Honor | Rutgers presentation, 400+ models |
 
-</td>
-<td valign="top" width="50%">
-
-**📺 Science & space news to watch**
+#### 📺 Science & space news to watch
 
 | Video | Source |
 |---|:-:|
@@ -210,10 +203,6 @@ A hospital-campus first-aid training sim built in **Blender** and **Unity** for 
 | 🔭 [How Astronauts Will Observe the Moon](https://svs.gsfc.nasa.gov/14952) | NASA Goddard |
 | 🛠️ [Student-Built Space Hardware (HUNCH)](https://www.nasa.gov/podcasts/houston-we-have-a-podcast/student-built-space-hardware/) | NASA JSC |
 | 🎓 [Students Team Up with NASA (HUNCH)](https://www.pbs.org/video/local-students-team-up-with-nasa-astronauts-q1hw33/) | PBS |
-
-</td>
-</tr>
-</table>
 
 ### 👑 Premium collection
 
